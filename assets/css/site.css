@@ -1892,3 +1892,16 @@ body{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;line-height
 @media(max-width:900px){.container,.hero-slider .hero-content{width:calc(100% - 40px)}.header-inner{min-height:76px}.hero-slider{min-height:0;padding:76px 0 110px}.hero-slider h1{font-size:clamp(2.3rem,6vw,3.8rem)}.page-hero{padding:48px 0}.footgrid{gap:24px}}
 @media(max-width:700px){.container,.hero-slider .hero-content{width:calc(100% - 32px)}.header-inner{min-height:70px;gap:7px}.brand img{width:40px;height:40px}.brand strong{font-size:.68rem;letter-spacing:0}.hero-slider{padding:58px 0 94px}.hero-slider h1{font-size:clamp(2rem,8vw,3rem)}.hero-overlay{background:linear-gradient(90deg,#071322ed,#071322a8)}.trust-grid{padding:12px 0}.trust strong{font-size:1.45rem}.section{padding:48px 0}.section-head{margin-bottom:25px}.card-body,.service-card .card-body,.contact-panel,.stat,.person{padding:22px}.card img{height:220px}.machinery-gallery .machinery-gallery-slide{height:100%}.split img{height:280px;box-shadow:6px 6px 0 #e3eaf2}.page-hero{padding:36px 0}.page-hero h1{font-size:2.25rem}.cta{padding:25px}.person img{width:85px;height:100px}.site-footer{padding:42px 0 24px}.copyright{padding-bottom:55px}.topbar .container{gap:8px;flex-wrap:wrap}.topbar-email{overflow-wrap:anywhere}.whatsapp{font-size:.85rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Final corporate finishing */
+.enquiry-action{margin-top:18px;align-self:flex-start;text-decoration:none;border:1px solid #b9c8d8;color:#172b43;background:#fff;display:inline-flex;align-items:center;justify-content:center}
+.enquiry-action:hover{background:#0b182b;color:#fff;border-color:#0b182b}
+.service-card .card-body,.machinery-grid .card-body{display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.service-card,.machinery-grid .card{display:flex;flex-direction:column}
+.service-card .enquiry-action,.machinery-grid .enquiry-action{margin-top:auto}
+.service-card ul,.machinery-grid .card-body p{margin-bottom:22px}
+.machinery-grid .card .machinery-gallery-slide{object-fit:cover}
+:focus-visible{outline:3px solid #f47b20;outline-offset:4px}
+.whatsapp{box-shadow:0 6px 22px #08132130}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.enquiry-action,.nav a,.whatsapp{transition:background .18s,color .18s,box-shadow .18s}.whatsapp:hover{box-shadow:0 9px 28px #08132150}}
+@media(max-width:700px){.enquiry-action{width:100%}.brand{min-width:0}.brand strong{overflow-wrap:anywhere}.header-inner{gap:6px}}

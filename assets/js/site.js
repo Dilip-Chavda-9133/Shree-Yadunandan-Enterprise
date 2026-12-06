@@ -25,15 +25,16 @@ document.addEventListener("DOMContentLoaded", function () {
       navMachinery: "Machinery",
       navExperience: "Experience",
       navContact: "Contact",
+      enquiryAction: "Enquire Now",
 
       heroEyebrow: "INFRASTRUCTURE • HEAVY MACHINERY • EXPERIENCE",
-      heroTitle: "Building Capability for India's Infrastructure Projects.",
+      heroTitle: "Building Infrastructure. Delivering Excellence.",
       heroDescription: "Shree Yadunandan Enterprise (SYE Infra) brings infrastructure-sector experience since 2004, with work across road, pipeline, drainage, mining and water canal projects.",
       heroButton1: "Discuss a Requirement ↗",
       heroButton2: "Explore Machinery",
 
       trustSince: "Working since",
-      trustStates: "Reported work locations",
+      trustStates: "States of Operation",
       trustCategories: "Infrastructure work types",
       trustLocation: "Gujarat, India",
 
@@ -94,9 +95,10 @@ document.addEventListener("DOMContentLoaded", function () {
       navMachinery: "मशीनरी",
       navExperience: "अनुभव",
       navContact: "संपर्क करें",
+      enquiryAction: "पूछताछ करें",
 
       heroEyebrow: "इन्फ्रास्ट्रक्चर • भारी मशीनरी • अनुभव",
-      heroTitle: "भारत की इन्फ्रास्ट्रक्चर परियोजनाओं के लिए हमारी क्षमता।",
+      heroTitle: "इन्फ्रास्ट्रक्चर निर्माण। उत्कृष्टता की ओर।",
       heroDescription: "श्री यदुनंदन एंटरप्राइज (SYE Infra) को वर्ष 2004 से इन्फ्रास्ट्रक्चर क्षेत्र में अनुभव है। हमारे कार्य अनुभव में सड़क, पाइपलाइन, ड्रेनेज, खनन और जल नहर परियोजनाएँ शामिल हैं।",
       heroButton1: "अपनी आवश्यकता पर चर्चा करें ↗",
       heroButton2: "मशीनरी देखें",
@@ -164,9 +166,10 @@ document.addEventListener("DOMContentLoaded", function () {
       navMachinery: "મશીનરી",
       navExperience: "અનુભવ",
       navContact: "સંપર્ક",
+      enquiryAction: "પૂછપરછ કરો",
 
       heroEyebrow: "ઇન્ફ્રાસ્ટ્રક્ચર • હેવી મશીનરી • અનુભવ",
-      heroTitle: "ભારતના ઇન્ફ્રાસ્ટ્રક્ચર પ્રોજેક્ટ્સ માટે અમારી કાર્યક્ષમતા.",
+      heroTitle: "ઇન્ફ્રાસ્ટ્રક્ચરનું નિર્માણ. શ્રેષ્ઠતા તરફ.",
       heroDescription: "શ્રી યદુનંદન એન્ટરપ્રાઇઝ (SYE Infra) ને વર્ષ 2004થી ઇન્ફ્રાસ્ટ્રક્ચર ક્ષેત્રનો અનુભવ છે. અમારા કાર્ય અનુભવમાં રોડ, પાઇપલાઇન, ડ્રેનેજ, માઇનિંગ અને વોટર કેનાલ પ્રોજેક્ટ્સનો સમાવેશ થાય છે.",
       heroButton1: "તમારી જરૂરિયાત વિશે ચર્ચા કરો ↗",
       heroButton2: "મશીનરી જુઓ",
@@ -319,7 +322,7 @@ document.addEventListener("DOMContentLoaded", function () {
       experienceStates: "6 States",
       experienceCategories: "5 Categories",
       experienceStat1: "Infrastructure-sector experience",
-      experienceStat2: "Reported work locations",
+      experienceStat2: "Work Locations",
       experienceStat3: "Infrastructure project types",
 
       experienceStatesTitle: "States We Have Worked In",
@@ -338,7 +341,7 @@ document.addEventListener("DOMContentLoaded", function () {
       experienceCanal: "Water Canal Projects",
 
       businessRelationships: "Business relationships",
-      experienceCompaniesTitle: "Companies Named in Our Work History",
+      experienceCompaniesTitle: "Our Industry Experience",
       companyReference: "Company reference",
 
       contactPageTitle: "Contact | Shree Yadunandan Enterprise, Jamnagar",
@@ -362,7 +365,7 @@ document.addEventListener("DOMContentLoaded", function () {
       contactDetail2: "Project location",
       contactDetail3: "Type of work or equipment required",
       contactDetail4: "Expected start date and duration",
-      contactDetail5: "Price",
+      contactDetail5: "Budget / Commercial Requirements",
       contactFormNotice: "This version uses direct phone, WhatsApp and email contact. An online enquiry form should be added only after choosing a secure form-processing service and spam protection."
     },
 
@@ -473,7 +476,7 @@ document.addEventListener("DOMContentLoaded", function () {
       experienceCanal: "जल नहर परियोजनाएँ",
 
       businessRelationships: "व्यावसायिक संबंध",
-      experienceCompaniesTitle: "हमारे कार्य इतिहास में उल्लिखित कंपनियाँ",
+      experienceCompaniesTitle: "हमारा औद्योगिक अनुभव",
       experienceCompaniesDescription: "इस वेबसाइट के लिए दी गई जानकारी के आधार पर नाम सूचीबद्ध हैं। इससे किसी समर्थन या वर्तमान संबद्धता का संकेत नहीं मिलता।",
       companyReference: "कंपनी का संदर्भ",
 
@@ -500,7 +503,7 @@ document.addEventListener("DOMContentLoaded", function () {
       contactDetail2: "परियोजना का स्थान",
       contactDetail3: "आवश्यक कार्य या उपकरण का प्रकार",
       contactDetail4: "अपेक्षित प्रारंभ तिथि और अवधि",
-      contactDetail5: "कीमत",
+      contactDetail5: "बजट / व्यावसायिक आवश्यकताएँ",
       contactFormNotice: "इस संस्करण में सीधे फोन, WhatsApp और ईमेल से संपर्क किया जा सकता है। ऑनलाइन पूछताछ फॉर्म सुरक्षित फॉर्म सेवा और स्पैम सुरक्षा चुनने के बाद ही जोड़ा जाना चाहिए।"
     },
 
@@ -611,7 +614,7 @@ document.addEventListener("DOMContentLoaded", function () {
       experienceCanal: "વોટર કેનાલ પ્રોજેક્ટ્સ",
 
       businessRelationships: "વ્યવસાયિક સંબંધો",
-      experienceCompaniesTitle: "અમારા કાર્ય ઇતિહાસમાં ઉલ્લેખિત કંપનીઓ",
+      experienceCompaniesTitle: "અમારો ઔદ્યોગિક અનુભવ",
       experienceCompaniesDescription: "આ વેબસાઇટ માટે આપવામાં આવેલી માહિતીના આધારે નામો દર્શાવ્યાં છે. તે કોઈ સમર્થન અથવા વર્તમાન જોડાણ સૂચવતા નથી.",
       companyReference: "કંપનીનો ઉલ્લેખ",
 
@@ -638,7 +641,7 @@ document.addEventListener("DOMContentLoaded", function () {
       contactDetail2: "પ્રોજેક્ટનું સ્થળ",
       contactDetail3: "જરૂરી કામ અથવા સાધનનો પ્રકાર",
       contactDetail4: "અપેક્ષિત શરૂઆતની તારીખ અને સમયગાળો",
-      contactDetail5: "કિંમત",
+      contactDetail5: "બજેટ / વ્યાવસાયિક જરૂરિયાતો",
       contactFormNotice: "આ સંસ્કરણમાં સીધો ફોન, WhatsApp અને ઈમેઇલ દ્વારા સંપર્ક કરી શકાય છે. સુરક્ષિત ફોર્મ સેવા અને સ્પામ સુરક્ષા પસંદ કર્યા પછી જ ઓનલાઇન પૂછપરછ ફોર્મ ઉમેરવું જોઈએ."
     }
 
